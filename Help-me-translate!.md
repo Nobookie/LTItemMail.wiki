@@ -1,4 +1,4 @@
-## Do you want to help me translate my plugin?
+## Can you help me translate the plugin?
 
 Follow these simple steps:
 1. First clone this repository so you can make a pull request when you finish.
