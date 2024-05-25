@@ -1,1 +1,0 @@
-### If you want to learn how to use the API: [https://leothawne.github.io/javadocs/LTItemMail/](https://leothawne.github.io/javadocs/LTItemMail/)
